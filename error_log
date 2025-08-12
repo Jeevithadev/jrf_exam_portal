@@ -1,0 +1,77 @@
+[30-May-2025 09:30:07 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.32. in /etc/apache2/epdb/vendor/composer/platform_check.php on line 24
+[30-May-2025 09:38:07 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 09:38:55 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 09:39:14 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 09:39:56 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 09:43:40 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 09:44:47 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 09:45:49 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 10:05:25 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 10:11:47 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 10:13:36 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 10:37:27 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 10:38:12 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 11:16:52 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 11:22:34 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 11:27:09 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 11:30:51 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 11:34:04 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 13:28:21 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 13:29:19 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 13:32:25 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 14:02:04 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[30-May-2025 16:23:04 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:20:03 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:20:03 UTC] PHP Warning:  require(/home/igcjrf/epdb/vendor/autoload.php): Failed to open stream: No such file or directory in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:20:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/igcjrf/epdb/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php84/root/usr/share/pear') in /home/igcjrf/epdb/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:20:03 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:20:03 UTC] PHP Warning:  require(/home/igcjrf/epdb/vendor/autoload.php): Failed to open stream: No such file or directory in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:20:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/igcjrf/epdb/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php84/root/usr/share/pear') in /home/igcjrf/epdb/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:27:59 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:27:59 UTC] PHP Warning:  require(/home/igcjrf/epdb/vendor/autoload.php): Failed to open stream: No such file or directory in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:27:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/igcjrf/epdb/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php84/root/usr/share/pear') in /home/igcjrf/epdb/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:28:07 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:28:07 UTC] PHP Warning:  require(/home/igcjrf/epdb/vendor/autoload.php): Failed to open stream: No such file or directory in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:28:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/igcjrf/epdb/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php84/root/usr/share/pear') in /home/igcjrf/epdb/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 01:44:08 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:44:08 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:44:08 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 01:44:08 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 03:14:29 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 03:14:29 UTC] PHP Warning:  require(/home/igcjrf/epdb/vendor/autoload.php): Failed to open stream: No such file or directory in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 03:14:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/igcjrf/epdb/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php84/root/usr/share/pear') in /home/igcjrf/epdb/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 03:16:27 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 03:16:27 UTC] PHP Warning:  require(/home/igcjrf/epdb/vendor/autoload.php): Failed to open stream: No such file or directory in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 03:16:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/igcjrf/epdb/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php84/root/usr/share/pear') in /home/igcjrf/epdb/artisan:10
+Stack trace:
+#0 {main}
+  thrown in /home/igcjrf/epdb/artisan on line 10
+[31-May-2025 05:04:21 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 05:05:50 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 05:08:07 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 05:08:32 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 05:08:52 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 05:08:53 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 05:08:58 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 06:24:13 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 06:38:24 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 06:38:24 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 06:38:24 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 06:38:24 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[31-May-2025 06:51:26 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
+[03-Jun-2025 14:29:43 UTC] PHP Warning:  PHP Startup: session.gc_divisor must be greater than 0 in Unknown on line 0
